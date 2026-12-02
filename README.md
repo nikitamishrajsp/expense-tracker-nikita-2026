@@ -1,2 +1,17 @@
-# expense-tracker-nikita-2026
-A Python-based Personal Expense Tracker project that helps users manage income and expenses, calculate financial summaries, analyze category-wise spending, and visualize expenses using Pandas and Matplotlib.
+# Personal Expense Tracker
+
+A Python command-line project to record income and expenses, calculate a financial summary, analyze expenses by category, and view a category chart.
+
+## Requirements
+
+```bash
+pip install pandas matplotlib
+```
+
+## Run
+
+```bash
+python main.py
+```
+
+Transactions are stored in `expenses.csv` in the same folder as `main.py`.
